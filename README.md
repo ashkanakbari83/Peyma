@@ -28,6 +28,8 @@
 - **First-run welcome** – meet and name your companion, pick a few starter habits (the very first habit starts with 3 gift trophies)
 - **Installable PWA** – manifest, icons, offline-first service worker, install button in Settings (iOS shows the Add-to-Home-Screen hint)
 - **Self-hosted fonts** (Vazirmatn + JetBrains Mono via `@fontsource`) – no Google Fonts request, works offline and in restricted networks
+- **Calm, organized UX** – one primary action per screen: a single "I did it" button on the habit page (minimum / rest day as quiet secondary options), a Today header with one layout toggle, Insights split into Summary / Charts / Habits, Settings grouped into collapsible sections, delete moved into the edit sheet
+- **A companion with a voice** – 90+ context-aware lines (time of day, weekday, streaks, comebacks, your own "why" and minimum version) that never repeat back-to-back and never guilt-trip
 - **Persian & English** (RTL / LTR), **Jalali & Gregorian** calendar
 - **Dark / Light / System** theme, fully responsive (phone → desktop)
 - **No backend** – everything is stored in your browser (`localStorage`), with backup / restore in Settings

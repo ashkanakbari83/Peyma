@@ -60,8 +60,7 @@ export function Provider({children}){
     if(un){if(!silent)say(trophy);return trophy}
     if(silent){later();return trophy}
     const done=c.habits.filter(x=>x.log[d]).length
-    let {msg,big}=cheer({L,name:h.name,streak:sk,done,total:c.habits.length,comeback:away!=null&&away>=3,goal:!!h.goal&&sk===h.goal,token})
-    if(lvl===2&&!big)msg=X('حداقل رو زدی؛ از صفر خیلی بهتره 🌱 هر وقت حال داشتی کاملش کن','Minimum done, miles better than zero 🌱 Finish it whenever you feel like it')
+    const {msg,big}=cheer({L,name:h.name,streak:sk,done,total:c.habits.length,comeback:away!=null&&away>=3,goal:!!h.goal&&sk===h.goal,token,min:lvl===2,upgrade:was===2&&lvl===1,left:c.habits.filter(x=>!x.log[d]).map(x=>x.name)})
     const mode=S.fx||'on'
     if(mode==='off'){say(n(msg)+' · '+trophy)}
     else{setFx({k:Date.now(),color:h.color,msg:n(msg),trophy,big:big||b>a,x:ptr.current.x,y:ptr.current.y});buzz(big);if(mode==='on')chime(sk,big||b>a)}
