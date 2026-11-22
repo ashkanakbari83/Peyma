@@ -56,16 +56,7 @@ npm run preview    # preview the build
 
 Requires Node.js 18+ (20+ recommended).
 
-## 🗂 Project structure | ساختار
 
-```
-src/
-├─ lib/core.js         # pure logic: dates, Jalali, streaks, trophy formula, worlds & stories
-├─ lib/i18n.js         # Persian strings
-├─ store.jsx           # state, theme, language, routing, timer, toasts
-├─ components/         # Home, Detail, Stats, Road, Timer, Header, Footer, Sheets …
-└─ styles.css          # design tokens (dark/light) + components
-```
 
 ## 🌐 Deploy | انتشار
 
