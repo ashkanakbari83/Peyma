@@ -18,6 +18,7 @@
 - **Habits & heatmaps** – build / quit habits, GitHub-style heatmap per habit, streaks and streak goals
 - **Trophy Road** – 10 worlds with a story each; every check-in earns trophies with a streak multiplier, and the page takes the theme of the world you are in
 - **Focus timer** – presets (5 → 90 min) + custom time, can auto-complete a habit when finished
+- **Day plan (time blocking)** – write down today's tasks first, then place them on an hour-by-hour timeline (tap an hour, use *Schedule*, or drag on desktop); overlaps, a live "now" line, carry-over of yesterday's unfinished tasks and one-tap focus timer per block
 - **Insights** – 7/30/90/180-day ranges, per-habit filter, trends, weekday chart, overall heatmap, ranking
 - **Companion & celebrations** – a little creature that follows your day, confetti + sound on every check-in, a full-screen card when a new world opens
 - **Forgiving streaks** – earn a rest day every 7-day streak (max 2); they auto-repair a streak when you were away. Past days stay locked
