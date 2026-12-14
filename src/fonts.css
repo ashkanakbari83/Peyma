@@ -1,0 +1,7 @@
+/* Doran: the app font (Persian + Latin + digits, 6 weights) */
+@font-face{font-family:'Doran';font-style:normal;font-weight:100;font-display:swap;src:url('./fonts/Doran-Thin.woff2') format('woff2')}
+@font-face{font-family:'Doran';font-style:normal;font-weight:300;font-display:swap;src:url('./fonts/Doran-Light.woff2') format('woff2')}
+@font-face{font-family:'Doran';font-style:normal;font-weight:400;font-display:swap;src:url('./fonts/Doran-Regular.woff2') format('woff2')}
+@font-face{font-family:'Doran';font-style:normal;font-weight:500;font-display:swap;src:url('./fonts/Doran-Medium.woff2') format('woff2')}
+@font-face{font-family:'Doran';font-style:normal;font-weight:700;font-display:swap;src:url('./fonts/Doran-Bold.woff2') format('woff2')}
+@font-face{font-family:'Doran';font-style:normal;font-weight:800;font-display:swap;src:url('./fonts/Doran-ExtraBold.woff2') format('woff2')}
