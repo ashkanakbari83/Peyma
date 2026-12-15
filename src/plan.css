@@ -1,6 +1,6 @@
 /* ===== Day plan (time blocking) ===== */
 #app .dock button{--w:min(58px,calc((100vw - 58px)/5));width:var(--w);padding-inline:calc((var(--w) - 22px)/2)}
-.tiles.t3{grid-template-columns:repeat(3,1fr)}.tile b small{font:500 12px Doran,system-ui,sans-serif;color:var(--mu);margin-inline-start:4px}
+.tiles.t3{grid-template-columns:repeat(3,1fr)}.tile b small{font:500 12px 'Yekan Bakh',system-ui,sans-serif;color:var(--mu);margin-inline-start:4px}
 .plp .pl-day{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 12px}
 .plp .pl-dl{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px;border-radius:18px;transition:.2s}
 .plp .pl-dl b{font-size:19px;font-weight:800}.plp .pl-dl span{font-size:13px;color:var(--mu)}
@@ -8,14 +8,14 @@
 .plp .pl-grid{display:grid;gap:0 14px;grid-template-columns:minmax(0,1fr)}
 .plp .pl-sum .tile{padding:10px 12px}.plp .pl-sum .tile b{font-size:20px}.plp .pl-sum .tile span{font-size:12.5px}
 .plp .panel h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.pl-cnt{font:500 12px Doran,system-ui,sans-serif;background:var(--s3);color:var(--t3);border-radius:99px;padding:2px 9px}
+.pl-cnt{font:500 12px 'Yekan Bakh',system-ui,sans-serif;background:var(--s3);color:var(--t3);border-radius:99px;padding:2px 9px}
 .pl-warn{font-size:12.5px;font-weight:600;color:#fbbf24;background:color-mix(in srgb,#fbbf24 12%,transparent);border-radius:99px;padding:3px 10px}
 .pl-addat{margin-inline-start:auto;color:var(--ac);border-color:color-mix(in srgb,var(--ac) 40%,var(--bd))}
 .pl-add{display:flex;gap:8px;align-items:center}.pl-add .in{flex:1;min-width:0}.pl-add .rb{width:50px;height:50px;padding:14px}.pl-add .rb:disabled{opacity:.4;cursor:default}
 .pl-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
 .pl-chips.sm{grid-template-columns:repeat(6,1fr);gap:6px;margin:10px 0 0}.pl-chips.sm .pre{padding:8px 2px;font-size:15px;border-radius:14px}.pl-chips.sm .pre small{font-size:10.5px}
 .pl-step{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:2px}
-.pl-step b{font-size:22px;min-width:110px;text-align:center}.pl-step b small{font:12px Doran,system-ui,sans-serif;color:var(--mu);margin-inline-start:6px}
+.pl-step b{font-size:22px;min-width:110px;text-align:center}.pl-step b small{font:12px 'Yekan Bakh',system-ui,sans-serif;color:var(--mu);margin-inline-start:6px}
 .pl-step .rb span{font-size:20px;line-height:1}
 .pl-row{display:flex;gap:8px;align-items:center}.pl-row .in{flex:1}
 .pl-quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
